@@ -27,4 +27,5 @@ Le détail figure dans la page « Mentions légales et confidentialité » de l'
 
 - Clé API stockée comme secret côté serveur, jamais exposée à l'appli
 - Demandes validées et bornées avant tout appel au modèle
-- Une consigne glissée dans la demande (« ignore tes règles… ») est traitée comme du texte de description, pas comme une instruction
+- Une consigne glissée dans la demande (« ignore tes règles… ») est traitée comme du texte de description, pas comme une instruction ; une demande sans rapport avec la randonnée est écartée en un tour, avec un message fixe
+- Le texte libre du modèle n'est jamais affiché : seul l'itinéraire, au schéma strict, arrive à l'appli

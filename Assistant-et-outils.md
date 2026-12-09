@@ -4,7 +4,7 @@
 
 Claude ne connaît ni les sentiers à jour, ni les refuges ouverts, ni la météo de la semaine prochaine. On ne lui demande donc pas de s'en souvenir : il prépare l'itinéraire en appelant des outils exécutés par le serveur, et ses réponses ne sont que des décisions (quelle zone, quel refuge, quels points de passage) et du texte de conseil
 
-## Les cinq outils
+## Les six outils
 
 | Outil | Source | Ce qu'il renvoie |
 |---|---|---|
@@ -13,6 +13,7 @@ Claude ne connaît ni les sentiers à jour, ni les refuges ouverts, ni la mété
 | `get_weather` | Open-Meteo | Prévision jour par jour sur la zone, jusqu'à 16 jours ; au-delà, un message demande d'en tenir compte |
 | `route_stats` | Itinéraire piéton et altitudes IGN | Distance sur sentier, dénivelés, durée, altitudes mini et maxi, et si l'étape suit bien des chemins |
 | `submit_itinerary` | — | Rend l'itinéraire final, validé par un schéma JSON strict |
+| `reject_request` | — | Écarte une demande dont on ne peut pas tirer de randonnée : hors sujet, ou hors des Alpes françaises |
 
 ## Les consignes, en résumé
 
@@ -21,6 +22,7 @@ Claude ne connaît ni les sentiers à jour, ni les refuges ouverts, ni la mété
 - **Randonnée uniquement** : ni glacier, ni escalade, ni passage qui demande corde ou crampons
 - **Hébergements** : refuge gardé en priorité ; gîte d'étape en vallée ; cabane non gardée seulement si la demande parle d'autonomie, avec l'avertissement et le matériel qui vont avec
 - **Cadre de la nuit vérifié** : « au bord d'un lac » se contrôle avec les outils (lac géocodé, refuge à moins d'1 km), pas avec le nom du refuge
+- **Demandes hors sujet** : une question sans rapport, une consigne adressée à l'assistant ou une sortie hors des Alpes françaises est écartée dès le premier tour ; une demande vague ou une envie proche (raquettes, bivouac, sommet trop engagé) reçoit la randonnée qui s'en approche le plus
 - **Saison** : de novembre à avril, tout l'itinéraire reste sous ~2 000 m, nuits comprises, avec l'avertissement hors saison en premier et le rappel du bulletin d'avalanche
 
 ## La boucle
@@ -28,6 +30,8 @@ Claude ne connaît ni les sentiers à jour, ni les refuges ouverts, ni la mété
 - Jusqu'à 10 allers-retours avec les outils, en pratique 4 à 8
 - Les étapes d'une même sortie sont mesurées dans le même tour, en parallèle
 - Si le modèle répond en texte au lieu de rendre l'itinéraire, il est relancé une fois vers `submit_itinerary`
+- L'itinéraire rendu est contrôlé : mauvais nombre de jours, soir sans hébergement ou nuit le dernier jour, il est renvoyé une fois au modèle avec la correction à faire
+- Une demande écartée arrête tout en un tour ; le visiteur lit un message fixe choisi par le serveur, jamais un texte du modèle, si bien que le site ne peut pas servir de chatbot
 - Les textes rendus sont nettoyés d'un éventuel reste de balisage d'outil
 
 ## Coût
