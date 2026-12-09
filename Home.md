@@ -11,7 +11,7 @@ Ce wiki explique comment l'application est construite et vérifiée. Le code sou
 | [Architecture](Architecture) | Les briques, le trajet d'une demande, l'hébergement |
 | [Assistant et outils](Assistant-et-outils) | Comment Claude prépare un itinéraire avec des outils, et ce qu'on lui interdit |
 | [Tracés et mesures](Traces-et-mesures) | Itinéraire piéton IGN, altitudes, dénivelés, durée, météo au point haut |
-| [Tests et évaluations](Tests-et-evaluations) | 54 tests unitaires, 8 scénarios de génération, ce qu'ils ont permis de corriger |
+| [Tests et évaluations](Tests-et-evaluations) | 57 tests unitaires, 8 scénarios de génération, ce qu'ils ont permis de corriger |
 | [Performance et Lighthouse](Performance-et-Lighthouse) | Scores, méthode de mesure, corrections apportées |
 | [Accessibilité et interface](Accessibilite-et-interface) | WCAG 2.2 AA, clavier, couleurs des jours, typographie française |
 | [Hors réseau](Hors-reseau) | Appli installable, sorties enregistrées, carte sans connexion, GPX, impression |

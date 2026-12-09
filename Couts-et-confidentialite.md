@@ -5,10 +5,10 @@
 | Garde-fou | Réglage au lancement |
 |---|---|
 | Quota par visiteur | 3 itinéraires par jour (une retouche compte comme une demande) |
-| Quota du site | 50 itinéraires par jour |
+| Quota du site | 15 itinéraires par jour, remis à zéro à minuit (heure de Paris) : c'est un site de démonstration |
 | Plafond de dépense | Limite mensuelle sur l'espace de travail de l'API, la seule limite dure |
 | Taille d'une génération | 10 tours au plus, 8 000 tokens par réponse, demande de 600 caractères et 5 jours au plus |
-| Quota atteint ou pas de clé | Itinéraire d'exemple, sans appel au modèle |
+| Quota atteint ou pas de clé | Message qui invite à revenir le lendemain, et itinéraire d'exemple, sans appel au modèle |
 
 Les quotas sont prudents au lancement et se remontent d'après la consommation réelle
 

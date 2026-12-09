@@ -2,7 +2,7 @@
 
 Deux niveaux : des tests unitaires rapides et gratuits, lancés à chaque déploiement, et des scénarios de génération réels, payants, lancés à la demande quand les consignes changent
 
-## 54 tests unitaires (Vitest)
+## 57 tests unitaires (Vitest)
 
 | Domaine | Ce qui est vérifié |
 |---|---|
@@ -10,6 +10,7 @@ Deux niveaux : des tests unitaires rapides et gratuits, lancés à chaque déplo
 | Mesure des étapes | Tracé IGN suivi et montée comptée sur les altitudes IGN ; détour par la route écarté ; repli en lignes droites ; repli des altitudes sur Open-Meteo ; bruit de moins de 3 m ignoré. Les services externes sont simulés |
 | Hébergements | Filtre par type, tri par distance, rayon respecté, message quand rien n'est trouvé |
 | Demandes reçues | Demande correcte acceptée ; texte trop court ou trop long, date, durée et niveau invalides refusés ; retouche bornée et nettoyée |
+| Quotas du jour | Jour compté à l'heure de Paris ; quota du site et limite par visiteur, avec leur message |
 | Textes du modèle | Reste de balisage d'outil coupé, texte ordinaire laissé intact |
 | Boucle avec Claude (API simulée) | Demande écartée arrêtée au premier tour avec le bon message ; itinéraire au mauvais nombre de jours renvoyé une fois au modèle, puis accepté |
 | Appli | Saison du formulaire, export GPX (un tracé par jour, altitudes, échappement XML), tuiles hors réseau (limite, sous-domaines, doublons), typographie française |
