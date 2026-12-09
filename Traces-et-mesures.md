@@ -29,4 +29,4 @@ La prévision du jour est relevée au **point haut de l'étape**, là où il fai
 - Survol ou flèches du clavier : altitude et kilomètre du point, et le même point sur la carte
 - Repères de l'étape (cols, lacs, refuges) placés sur la courbe, et leur tableau pour les lecteurs d'écran
 
-[[images/etape.webp|alt=Carte d'une étape : profil d'altitude survolé au km 5,4 et bloc météo avec pluie verglaçante]]
+[[images/etape.webp|alt=Carte d'une étape : profil d'altitude survolé au km 7 et bloc météo avec grains de neige et gel possible]]
