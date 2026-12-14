@@ -1,5 +1,7 @@
 # Architecture
 
+**Français** · [English](Architecture-English)
+
 ## Les briques
 
 | Partie | Technologie | Rôle |

@@ -1,5 +1,7 @@
 # Tests et évaluations
 
+**Français** · [English](Tests-and-Evaluations)
+
 Deux niveaux : des tests unitaires rapides et gratuits, lancés à chaque déploiement, et des scénarios de génération réels, payants, lancés à la demande quand les consignes changent
 
 ## 57 tests unitaires (Vitest)

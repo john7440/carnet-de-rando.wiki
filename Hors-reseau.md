@@ -1,5 +1,7 @@
 # Hors réseau
 
+**Français** · [English](Offline-Use)
+
 En montagne, le réseau manque souvent là où on en a besoin. L'application est pensée pour être préparée en ligne et consultée sans connexion
 
 ## Ce qui reste disponible sans réseau

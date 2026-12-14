@@ -1,5 +1,7 @@
 # Performance et Lighthouse
 
+**Français** · [English](Performance-and-Lighthouse)
+
 ## Résultats
 
 Mesures du 9 décembre 2026, Lighthouse 13.7, sur la version de production servie avec compression (brotli) comme en ligne. Mobile : Moto G Power simulé, 4G lente, processeur ralenti 4 fois

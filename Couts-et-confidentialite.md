@@ -1,5 +1,7 @@
 # Coûts et confidentialité
 
+**Français** · [English](Costs-and-Privacy)
+
 ## Garde-fous de coût
 
 | Garde-fou | Réglage au lancement |

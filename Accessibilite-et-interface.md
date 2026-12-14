@@ -1,5 +1,7 @@
 # Accessibilité et interface
 
+**Français** · [English](Accessibility-and-Interface)
+
 ## Accessibilité
 
 - **0 violation axe** sur l'accueil et sur la page d'itinéraire, 100 en accessibilité dans Lighthouse sur toutes les pages mesurées

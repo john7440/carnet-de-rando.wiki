@@ -1,5 +1,7 @@
 # Tracés et mesures
 
+**Français** · [English](Routes-and-Measurements)
+
 Chaque chiffre affiché (distance, montée, descente, durée, point haut, température) est calculé par le serveur. Le modèle propose les points de passage ; la mesure, elle, ne dépend pas de lui
 
 ## Le tracé

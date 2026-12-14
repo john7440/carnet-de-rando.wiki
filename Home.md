@@ -1,5 +1,7 @@
 # Carnet de rando · wiki technique
 
+**Français** · [English](English)
+
 Planificateur de randonnées dans les Alpes françaises, propulsé par Claude. On décrit sa sortie en une phrase, l'assistant choisit les étapes et les refuges, relève la météo au point haut et trace chaque jour sur les sentiers de l'IGN
 
 Ce wiki explique comment l'application est construite et vérifiée. Le code source est privé : les pages décrivent les choix et les mesures, sans le reproduire

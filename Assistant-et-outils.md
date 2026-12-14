@@ -1,5 +1,7 @@
 # Assistant et outils
 
+**Français** · [English](Assistant-and-Tools)
+
 ## Principe
 
 Claude ne connaît ni les sentiers à jour, ni les refuges ouverts, ni la météo de la semaine prochaine. On ne lui demande donc pas de s'en souvenir : il prépare l'itinéraire en appelant des outils exécutés par le serveur, et ses réponses ne sont que des décisions (quelle zone, quel refuge, quels points de passage) et du texte de conseil
